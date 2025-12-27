@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ENG">
+<head>
+    <meta charset="UTF-8">
+    <title>✨Student Info✨</title>
+
+    <style>
+        body {
+            font-family: "Tahoma", sans-serif;
+            background: #f3f5f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        .info-box {
+            background: #f9fafc;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            border-right: 4px solid #4a90e2;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>✨MY INFO✨</h1>
+
+        <div class="info-box">
+            <span class="label">Name:</span> {{ name | capfirst |add:" Hossam Hemida " }}
+        </div>
+
+        <div class="info-box">
+            <span class="label">Student ID:</span> {{ student_id | stringformat:"s" }}
+        </div>
+
+        <div class="info-box">
+            <span class="label">date of birth:</span> {{ date_of_birth | timesince }}
+        </div>
+
+        <div class="info-box">
+            <span class="label">Address:</span> {{ address | upper }}
+        </div>
+
+        <div class="info-box">
+            <span class="label">Hobbies:</span> {{ hobbies }}
+        </div>
+
+        <div class="info-box">
+            <span class="label">email:</span> {{ email | default:"empty" }}
+        </div>
+
+        <footer>
+           <h2>👀👀👀👀نورت👀👀👀👀</h2>
+        </footer>
+    </div>
+
+</body>
+</html>
